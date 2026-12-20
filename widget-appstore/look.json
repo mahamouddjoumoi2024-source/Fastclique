@@ -1,0 +1,15 @@
+{
+  "level": 2,
+  "use": "personal",
+  "core": "count of tasks done out of total toward App Store release, current phase, each task with who does it (Toi/Moi) and a tick",
+  "asked": "",
+  "theme": false,
+  "build": "groceries",
+  "things": ["launch checklist", "progress track with 6 stages", "app icon tile", "rocket countdown", "review stamp", "boarding gate sign"],
+  "ideas": [
+    {"name": "Six-stage track", "body": "a row of 6 rounded segments, one per phase, filled violet as phases complete, on a white card", "holds": "segments show phases done, big number shows tasks done of total, list rows show tasks", "detail": "no rocket, no app icon", "own": false, "ground": "#FFFFFF #F1EEFB #5B21E6 #1C1830, dark #15131F", "type": "rounded", "rows": "empty ring or check, task name, Toi/Moi tag at end", "fit": 5, "calm": false},
+    {"name": "App icon tile", "body": "a big squircle tile like an app icon that fills up in violet from bottom as tasks get done", "holds": "fill height = share done, number inside tile", "detail": "no phase segments", "own": false, "ground": "#F6F4FF #5B21E6 #2A1F5C, dark #120F22", "type": "rounded", "rows": "tick, task, owner", "fit": 4, "calm": false},
+    {"name": "Review stamp", "body": "a round stamp outline that closes as an arc ring around the count", "holds": "ring arc = share done, center = count", "detail": "no list in small", "own": false, "ground": "#FFFFFF #0E7C66 #E6F4F0, dark #0F1A17", "type": "default", "rows": "tick, task, owner", "fit": 4, "calm": false},
+    {"name": "Calm card", "body": "white card, ink text, gray meta, violet for the count and ticks", "holds": "count on top, current phase under it, rows below", "detail": "no shape", "own": false, "ground": "#FFFFFF #6B6880 #5B21E6, dark #16141D", "type": "default", "rows": "tick, task, owner", "fit": 4, "calm": true}
+  ]
+}
